@@ -1,0 +1,219 @@
+  /* ==================================================
+  ソーシャルログインボタン（大）
+  ================================================== */
+
+  .social-btn{
+
+    /* 配置 */
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--social-btn-gap, 10px);
+
+    /* サイズ */
+    width: 100%;
+    max-width: var(--social-btn-max-width, 100%);
+    padding: var(--social-btn-padding-y, 6px) var(--social-btn-padding-x, 16px);
+    box-sizing: border-box;
+
+    /* 文字 */
+    font-size: var(--social-btn-font-size, 14px);
+    font-weight: var(--social-btn-font-weight, 600);
+    line-height: var(--social-btn-line-height, 1);
+    color: var(--social-btn-color, #1f2937);
+    text-decoration: none;
+
+    /* 枠・背景 */
+    background-color: var(--social-btn-bg, #ffffff);
+    border: var(--social-btn-border-width, 1px) solid var(--social-btn-border-color, #d1d5db);
+    border-radius: var(--social-btn-radius, 8px);
+
+    /* 操作時 */
+    cursor: pointer;
+    transition: var(--social-btn-transition, 0.2s ease);
+  }
+
+  .social-btn:hover{
+    background-color: var(--social-btn-hover-bg, #f9fafb);
+    opacity: var(--social-btn-hover-opacity, 0.96);
+  }
+
+  .social-btn:focus-visible{
+    outline: var(--social-btn-focus-width, 2px) solid var(--social-btn-focus-color, #2563eb);
+    outline-offset: var(--social-btn-focus-offset, 2px);
+  }
+
+  .social-btn__text{
+    flex:1;
+    text-align: center;
+  }
+
+  .social-btn__icon{
+    flex-shrink: 0;
+    display: block;
+    width: var(--social-btn-icon-size 35px);
+    height: var(--social-btn-icon-size, 35px);
+  }
+
+  /* ==================================================
+  ソーシャルログインボタン（小）
+  ================================================== */
+  .social-btn-little{
+    max-width: 80px;
+    display: inline-flex;
+    justify-content: center;
+  }
+
+  /* ==================================================
+   サービス別カラー
+   ================================================== */
+   
+  /* Google */
+  .social-btn--google {
+    background-color: #ffffff;
+    color: #1f2937;
+    border-color: #d1d5db;
+  }
+  .social-btn--google:hover {
+    background-color: #f9fafb;
+  }
+
+  /* Apple */
+  .social-btn--apple {
+    background-color: #000000;
+    color: #ffffff;
+    border-color: transparent;
+  }
+  .social-btn--apple:hover {
+    background-color: #1a1a1a;
+  }
+
+  /* Microsoft */
+  .social-btn--microsoft {
+    background-color: #ffffff;
+    color: #1f2937;
+    border-color: #d1d5db;
+  }
+  .social-btn--microsoft:hover {
+    background-color: #f3f4f6;
+  }
+
+  /* X */
+  .social-btn--x {
+    background-color: #0f1419;
+    color: #ffffff;
+    border-color: transparent;
+  }
+  .social-btn--x:hover {
+    background-color: #272c30;
+  }
+
+  /* LINE */
+  .social-btn--line {
+    background-color: #06c755;
+    color: #ffffff;
+    border-color: transparent;
+  }
+  .social-btn--line:hover {
+    background-color: #05b34c;
+  }
+
+  /* Instagram */
+  .social-btn--instagram {
+    background: linear-gradient(
+      45deg,
+      #feda75 0%,
+      #fa7e1e 25%,
+      #d62976 60%,
+      #962fbf 80%,
+      #4f5bd5 100%
+    );
+    color: #ffffff;
+    border: none;
+    outline: none;
+    box-shadow: none;
+  }
+
+  .social-btn--instagram:hover {
+    background: linear-gradient(
+      45deg,
+      #fbc65e 0%,
+      #ed6d16 25%,
+      #c41f69 60%,
+      #8526aa 80%,
+      #4050c4 100%
+    );
+    border: none;
+    box-shadow: none;
+  }
+
+  /* Facebook */
+  .social-btn--facebook {
+    background-color: #1877f2;
+    color: #ffffff;
+    border-color: #1877f2;
+  }
+  .social-btn--facebook:hover {
+    background-color: #1877f2;
+    border-color: #145dbf;
+  }
+
+  /* Yahoo!*/
+  .social-btn--yahoo {
+    background-color: #6001d2;
+    color: #ffffff;
+    border-color: transparent;
+  }
+  .social-btn--yahoo:hover {
+    background-color: #4b00a8;
+  }
+
+  /* Yahoo! JAPAN */
+  .social-btn--yahooJapan {
+    background-color: #ff0033;
+    color: #ffffff;
+    border: none;
+  }
+  .social-btn--yahooJapan:hover {
+    background-color: #e6002e;
+  }
+
+  /* Amazon */
+  .social-btn--amazon {
+    background-color: #232f3e;
+    color: #ffffff;
+    border-color: transparent;
+  }
+  .social-btn--amazon:hover {
+    background-color: #37475a;
+  }
+
+  /* GitHub */
+  .social-btn--github {
+    background-color: #24292f;
+    color: #ffffff;
+    border-color: transparent;
+  }
+  .social-btn--github:hover {
+    background-color: #32383f;
+  }
+
+  /* Passkey */
+  .social-btn--passkey {
+    background-color: #e8f0fe;
+    color: #174ea6;
+    border-color: #c2d7ff;
+  }
+  .social-btn--passkey:hover {
+    background-color: #d2e3fc;
+  }
+
+  /* Other / None */
+  .social-btn--other {
+    background-color: #f3f4f6;
+    color: #374151;
+    border-color: #d1d5db;
+  }
+  .social-btn--other:hover {
+    background-color: #e5e7eb;
+  }
