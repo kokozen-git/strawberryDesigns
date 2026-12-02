@@ -92,16 +92,6 @@
     background-color: #f9fafb;
   }
 
-  /* Apple */
-  .social-btn--apple {
-    background-color: #000000;
-    color: #ffffff;
-    border-color: transparent;
-  }
-  .social-btn--apple:hover {
-    background-color: #1a1a1a;
-  }
-
   /* Microsoft */
   .social-btn--microsoft {
     background-color: #ffffff;
