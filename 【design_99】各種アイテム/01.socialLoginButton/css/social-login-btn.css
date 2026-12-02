@@ -204,12 +204,12 @@
 
   /* Passkey */
   .social-btn--passkey {
-    background-color: #e8f0fe;
-    color: #174ea6;
-    border-color: #c2d7ff;
+    background-color: #ffffff;
+    color: #1f2937;
+    border-color: #d1d5db;
   }
   .social-btn--passkey:hover {
-    background-color: #d2e3fc;
+    background-color: #f9fafb;
   }
 
   /* Other / None */
