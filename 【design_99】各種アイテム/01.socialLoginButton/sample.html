@@ -12,15 +12,24 @@
       html { line-height: 1.15; }
       body { margin: 0; }
       h1 { margin: 0; font-size: inherit; font-weight: inherit; }
+
+      /* デモ用レイアウト */
+      .demo-section { max-width: 500px; margin: 10px auto; }
+      .demo-stack {
+        display: flex; align-items: center; flex-direction: column;
+        gap: 10px; padding-block: 25px;
+      }
+      .demo-row {
+        display: flex; align-items: center; justify-content: center;
+        flex-wrap: wrap; gap: 10px; padding-block: 25px;
+      }
     </style>
   </head>
 
   <body>
-    <div
-      style="max-width: 500px; margin: auto; margin-block: 10px;"
-    >
+    <div class="demo-section">
       <h1>デザインパターン1</h1>
-      <div style="display: flex; align-items: center; flex-direction: column; gap:10px; padding-block: 25px; " >
+      <div class="demo-stack">
         <a href="#" class="social-btn social-btn--google">
           <img class="social-btn__icon" src="./socialImages/google.svg" alt="">
           <span class="social-btn__text">Googleでログイン</span>
@@ -77,11 +86,9 @@
       </div>
     </div>
 
-     <div
-      style="max-width: 500px; margin: auto; margin-block: 10px;"
-    >
+     <div class="demo-section">
       <h1>デザインパターン2</h1>
-      <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap:10px; padding-block: 25px; " >
+      <div class="demo-row">
 
         <!-- Google -->
         <a href="#" class="social-btn social-btn--google social-btn-little">
@@ -113,8 +120,13 @@
           <img class="social-btn__icon" src="./socialImages/facebook.svg" alt="Facebook">
         </a>
 
-        <!-- Yahoo! JAPAN -->
+        <!-- Yahoo! -->
         <a href="#" class="social-btn social-btn--yahoo social-btn-little">
+          <img class="social-btn__icon" src="./socialImages/yahoo.svg" alt="Yahoo!">
+        </a>
+
+        <!-- Yahoo! JAPAN -->
+        <a href="#" class="social-btn social-btn--yahooJapan social-btn-little">
           <img class="social-btn__icon" src="./socialImages/yahoo.svg" alt="Yahoo! JAPAN">
         </a>
 
