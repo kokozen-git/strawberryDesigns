@@ -5,77 +5,126 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>ソーシャルログインボタン サンプル</title>
     <link rel="stylesheet" href="./css/config.css">
-    <link rel="stylesheet" href="./css/vendor/destyle.css">
     <link rel="stylesheet" href="./css/social-login-btn.css">
+    <style>
+
+      /* デモページ側のベーススタイル*/
+      *, *::before, *::after{ 
+        box-sizing: border-box; 
+      }
+      html{ 
+        line-height: 1.15; 
+      }
+      body{
+        margin: 0; 
+      }
+      h1{ 
+        margin: 0;
+        font-size: inherit;
+        font-weight: inherit; 
+      }
+
+      /* デモ用レイアウト */
+      .demo-section{ 
+        max-width: 500px; 
+        margin: 10px auto; 
+      }
+      .demo-stack{
+        display: flex; 
+        align-items: center; 
+        flex-direction: column;
+        gap: 10px; 
+        padding-block: 25px;
+      }
+      .demo-row{
+        display: flex; 
+        align-items: center; 
+        justify-content: center;
+
+        flex-wrap: wrap; 
+        gap: 10px; 
+        
+        padding-block: 25px;
+      }
+    </style>
   </head>
 
   <body>
-    <div
-      style="max-width: 500px; margin: auto; margin-block: 10px;"
-    >
+    <div class="demo-section">
       <h1>デザインパターン1</h1>
-      <div style="display: flex; align-items: center; flex-direction: column; gap:10px; padding-block: 25px; " >
+      <div class="demo-stack">
+
+        <!-- Google -->
         <a href="#" class="social-btn social-btn--google">
           <img class="social-btn__icon" src="./socialImages/google.svg" alt="">
           <span class="social-btn__text">Googleでログイン</span>
         </a>
 
+        <!-- Microsoft -->
         <a href="#" class="social-btn social-btn--microsoft">
           <img class="social-btn__icon" src="./socialImages/microsoft.svg" alt="">
           <span class="social-btn__text">Microsoftでログイン</span>
         </a>
 
+        <!-- X -->
         <a href="#" class="social-btn social-btn--x">
           <img class="social-btn__icon" src="./socialImages/x.svg" alt="">
           <span class="social-btn__text">Xでログイン</span>
         </a>
 
+        <!-- LINE -->
         <a href="#" class="social-btn social-btn--line">
           <img class="social-btn__icon" src="./socialImages/line.svg" alt="">
           <span class="social-btn__text">LINEでログイン</span>
         </a>
 
+        <!-- Instagram -->
         <a href="#" class="social-btn social-btn--instagram">
           <img class="social-btn__icon" src="./socialImages/instagram.svg" alt="">
           <span class="social-btn__text">Instagramでログイン</span>
         </a>
 
+        <!-- Facebook -->
         <a href="#" class="social-btn social-btn--facebook">
           <img class="social-btn__icon" src="./socialImages/facebook.svg" alt="">
           <span class="social-btn__text">Facebookでログイン</span>
         </a>
 
+        <!-- Yahoo! -->
         <a href="#" class="social-btn social-btn--yahoo">
           <img class="social-btn__icon" src="./socialImages/yahoo.svg" alt="">
           <span class="social-btn__text">Yahoo!でログイン</span>
         </a>
 
+        <!-- Yahoo! JAPAN -->
         <a href="#" class="social-btn social-btn--yahooJapan">
           <img class="social-btn__icon" src="./socialImages/yahoo.svg" alt="">
           <span class="social-btn__text">Yahoo! JAPANでログイン</span>
         </a>
 
+        <!-- GitHub -->
         <a href="#" class="social-btn social-btn--github">
           <img class="social-btn__icon" src="./socialImages/github.svg" alt="">
           <span class="social-btn__text">GitHubでログイン</span>
         </a>
 
+        <!-- Passkey -->
         <a href="#" class="social-btn social-btn--passkey">
           <img class="social-btn__icon" src="./socialImages/passkey.svg" alt="">
           <span class="social-btn__text">パスキーでログイン</span>
         </a>
 
+        <!-- Other -->
         <a href="#" class="social-btn social-btn--other">
+          <span class="social-btn__icon social-btn__icon--text" aria-hidden="true">…</span>
           <span class="social-btn__text">その他の方法でログイン</span>
         </a>
       </div>
     </div>
 
-     <div
-      style="max-width: 500px; margin: auto; margin-block: 10px;"
-    >
+     <div class="demo-section">
       <h1>デザインパターン2</h1>
-      <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap:10px; padding-block: 25px; " >
+      <div class="demo-row">
 
         <!-- Google -->
         <a href="#" class="social-btn social-btn--google social-btn-little">
@@ -107,8 +156,13 @@
           <img class="social-btn__icon" src="./socialImages/facebook.svg" alt="Facebook">
         </a>
 
-        <!-- Yahoo! JAPAN -->
+        <!-- Yahoo! -->
         <a href="#" class="social-btn social-btn--yahoo social-btn-little">
+          <img class="social-btn__icon" src="./socialImages/yahoo.svg" alt="Yahoo!">
+        </a>
+
+        <!-- Yahoo! JAPAN -->
+        <a href="#" class="social-btn social-btn--yahooJapan social-btn-little">
           <img class="social-btn__icon" src="./socialImages/yahoo.svg" alt="Yahoo! JAPAN">
         </a>
 
